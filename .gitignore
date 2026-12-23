@@ -1,0 +1,10 @@
+# Flash dumps and firmware: they contain credentials or third-party material
+backup/
+firmware/
+*.bin
+*.bin.part
+*.img
+*.gbl
+.obk-curl
+venv/
+__pycache__/
