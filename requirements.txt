@@ -1,1 +1,1 @@
-ltchiptool @ git+https://github.com/libretiny-eu/ltchiptool@a992959ed20bcfac15d6479f799898f8b1e3cca5
+ltchiptool @ git+https://github.com/libretiny-eu/ltchiptool@c817cb96286efeb99bce4dfd77c9e4d96180ad83

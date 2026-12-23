@@ -86,6 +86,10 @@ It uses [ltchiptool PR 98](https://github.com/libretiny-eu/ltchiptool/pull/98), 
 the time of writing. Installed this way, the `ltchiptool` command itself fails because
 LibreTiny data files are missing. The scripts here call its RTL8720D module directly.
 
+`requirements.txt` pins commit `c817cb9`, which skips stray bytes from the loader that caused
+read retries after writing. The gateway itself was converted with the previous one, `a992959`;
+`c817cb9` has only been tested here with the simulator.
+
 ## 3. Download mode
 
 ![Resistor between TX and GND, on the back of the adapter](img/resistor.svg)
