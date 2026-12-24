@@ -137,7 +137,7 @@ Then pulse ENABLE again **without the resistor**.
 1. Join the open WiFi network `OpenRTL8720D_XXXXXXXX` and open `http://192.168.4.1`.
 2. **Config → Configure WiFi**: enter your network. If you set a web password, the user is `admin`.
 3. Restart, and reserve its IP address in your router.
-4. Pins: **PA25** (25) `LED` channel 1, **PB22** (54) `WifiLED`, **PB23** (55) `Btn_n`.
+4. Pins: **PA25** (25) `LED` channel 1, **PB22** (54) `WifiLED`, **PB23** (55) `Btn`.
 5. Startup command:
 
 ```
